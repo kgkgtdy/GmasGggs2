@@ -118,10 +118,9 @@ impl Player {
         let rel_vel_x = if self.moving {
             let accel = if self.dir.signum() == rel_vel_x.signum() { MOVE_ACCEL } else { stop_accel };
             rel_vel_x + self.dir.signum() * accel
-        } else if self.on_ground {
-            if rel_vel_x.abs() > stop_accel { rel_vel_x - rel_vel_x.signum() * stop_accel } else { 0.0 }
         } else {
-            rel_vel_x
+            // no key held: stop on the ground and in the air, so jumps don't glide
+            if rel_vel_x.abs() > STOP_ACCEL { rel_vel_x - rel_vel_x.signum() * STOP_ACCEL } else { 0.0 }
         };
         self.vel.x = self.floor_vel.x + rel_vel_x;
         if self.queued_jump {
