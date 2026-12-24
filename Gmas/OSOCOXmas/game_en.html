@@ -556,6 +556,7 @@
    }
 
    function showButtonPopup(level, button, callback) {
+     setTimeout(callback, 0); return; // no info popups
      const buttonPopupContainer = document.getElementById("buttonPopupContainer");
      const closePopup = e => {
        buttonPopupContainer.style.display = "none";
@@ -569,7 +570,8 @@
      buttonPopupContainer.querySelector(".nextBtn").focus();
    }
 
-   function showLevelPopup(level, callback) {	
+   function showLevelPopup(level, callback) {
+     setTimeout(level == 5 ? function () { document.location.reload(); } : callback, 0); return; // no info popups	
      const levelPopupContainer = document.getElementById("levelPopupContainer");
      const closePopup = e => {
        levelPopupContainer.style.display = "none";
