@@ -445,7 +445,7 @@ function gate(args) {
 
     function handleKeyEvent(codeStr, down) {
         if (/^Arrow/.test(codeStr)) return;
-        codeStr = ({ w: "ArrowUp", a: "ArrowLeft", s: "ArrowDown", d: "ArrowRight" })[codeStr.toLowerCase()] || codeStr;
+        codeStr = ({ " ": "ArrowUp", a: "ArrowLeft", d: "ArrowRight" })[codeStr.toLowerCase()] || codeStr;
         try {
           const code = keycodes[codeStr];
           if (code != undefined) {
