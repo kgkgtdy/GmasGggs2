@@ -416,7 +416,7 @@ function gate(args) {
           Module.gateWasmOnResize(canvas.width, canvas.height);
           setSpriteAttribPointers();
           animationReq = requestAnimationFrame(updateAndDraw);
-          document.addEventListener('keydown', e => handleKeyEvent(e.key, true));
+          document.addEventListener('keydown', e => { if (!e.repeat) handleKeyEvent(e.key, true); });
           document.addEventListener('keyup', e => handleKeyEvent(e.key, false));
           canvas.addEventListener('mousemove', e => handleMouseMotion(e));
           canvas.addEventListener('mousedown', e => handleMouseEvent(e, true));
