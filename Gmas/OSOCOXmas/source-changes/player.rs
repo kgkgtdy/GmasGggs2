@@ -27,8 +27,8 @@ use asset_id::{AssetId, SpriteId, SoundId};
 
 pub const STEP_PERIOD: f64 = 1. / 60.;
 
-const MOVE_ACCEL: f64 = 150. * STEP_PERIOD;
-const STOP_ACCEL: f64 = 350. * STEP_PERIOD;
+const MOVE_ACCEL: f64 = 500. * STEP_PERIOD;
+const STOP_ACCEL: f64 = 1200. * STEP_PERIOD;
 const FALL_ACCEL: f64 = 360. * STEP_PERIOD;
 const JUMP_SPEED: f64 = 80.;
 const MAX_FALL_SPEED: f64 = 120.;
