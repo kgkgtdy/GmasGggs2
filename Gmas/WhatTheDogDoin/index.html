@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>What The Dog Doin</title>
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}#GameDiv{position:fixed;top:0;bottom:0;left:50%;transform:translateX(-50%);width:min(100vw,56.34vh)}#Cocos3dGameContainer,#GameCanvas{width:100%;height:100%}</style>
+<div id="GameDiv"><div id="Cocos3dGameContainer"><canvas id="GameCanvas"></canvas></div></div>
+<script src="src/system.bundle.dfb8d.js"></script>
+<script type="systemjs-importmap">{"imports":{"cc":"./cocos-js/cc.js"}}</script>
+<script>
+System.import('./src/application.6364b.js').then(({Application})=>{const a=new Application();return System.import('cc').then(cc=>{a.init(cc);return a.start()})}).catch(e=>console.error(e.stack||e))
+</script>

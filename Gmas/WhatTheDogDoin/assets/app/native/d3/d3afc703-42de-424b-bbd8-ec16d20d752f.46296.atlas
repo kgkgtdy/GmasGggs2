@@ -1,0 +1,27 @@
+
+skeleton.png
+size: 128,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+anniu
+  rotate: false
+  xy: 33, 150
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+anniu2
+  rotate: true
+  xy: 2, 3
+  size: 145, 72
+  orig: 147, 74
+  offset: 1, 1
+  index: -1
+anniu_guang
+  rotate: false
+  xy: 2, 150
+  size: 29, 405
+  orig: 29, 405
+  offset: 0, 0
+  index: -1
