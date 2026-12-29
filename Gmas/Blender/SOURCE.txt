@@ -1,0 +1,2 @@
+Blender compiled to WebAssembly. Official web build from https://developer.puter.com/labs/blender/ (files unchanged).
+Source: https://github.com/heyputer/blender-wasm  License: GPL-2.0 (see LICENSE).
